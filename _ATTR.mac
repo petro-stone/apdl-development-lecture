@@ -1,0 +1,18 @@
+! _ATTR
+
+
+/prep7
+
+SEC_flange = 1
+SEC_web    = 2
+
+et,1,181
+
+mp,ex,1,2e11
+mp,prxy,1,0.3
+
+sectype,SEC_flange,shell,,'FLANGE'
+secdata,tf,1
+
+sectype,SEC_web,shell,,'ALMA'
+secdata,tw,1

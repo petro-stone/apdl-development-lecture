@@ -1,0 +1,12 @@
+/BATCH  
+/COM,ANSYS RELEASE 2025 R1           BUILD 25.1      UP20241202       10:57:08
+/input,menust,tmp,''
+/GRA,POWER
+/GST,ON
+/PLO,INFO,3
+/GRO,CURL,ON
+/CPLANE,1   
+/REPLOT,RESIZE  
+WPSTYLE,,,,,,,,0
+/REPLOT,RESIZE  
+/INPUT,'__DATA-tbeam','mac','C:\repos\apdl-development-lecture\models\m1\',, 0  

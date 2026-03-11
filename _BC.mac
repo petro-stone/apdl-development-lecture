@@ -1,0 +1,17 @@
+! _BC
+
+
+/solu
+
+lsel,s,loc,x,0
+lsel,a,loc,x,L
+nsll,s,1
+d,all,all,0
+
+lsel,s,loc,y,0
+lsel,r,loc,z,d
+nsll,s,1
+*get,nc,node,,count
+nf = q*L/nc
+f,all,fz,-nf
+

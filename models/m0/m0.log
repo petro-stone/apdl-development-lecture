@@ -1,0 +1,37 @@
+/BATCH  
+/COM,ANSYS RELEASE 2025 R1           BUILD 25.1      UP20241202       10:42:58
+/input,menust,tmp,''
+/GRA,POWER
+/GST,ON
+/PLO,INFO,3
+/GRO,CURL,ON
+/CPLANE,1   
+/REPLOT,RESIZE  
+WPSTYLE,,,,,,,,0
+/REPLOT,RESIZE  
+/INPUT,'_example','mac','C:\repos\apdl-development-lecture\',, 0
+init
+/COM,ANSYS RELEASE 2025 R1           BUILD 25.1      UP20241202       10:43:40
+/INPUT,'_example','mac','C:\repos\apdl-development-lecture\',, 0
+/BATCH  
+/COM,ANSYS RELEASE 2025 R1           BUILD 25.1      UP20241202       10:45:01
+/input,menust,tmp,''
+/GRA,POWER
+/GST,ON
+/PLO,INFO,3
+/GRO,CURL,ON
+/CPLANE,1   
+/REPLOT,RESIZE  
+WPSTYLE,,,,,,,,0
+/REPLOT,RESIZE  
+/INPUT,'_example','mac','C:\repos\apdl-development-lecture\',, 0
+/vup,1,z
+/view,1,1,1,1   
+/auto,1 
+/eshape,1   
+plnsol,s,eqv
+init
+/COM,ANSYS RELEASE 2025 R1           BUILD 25.1      UP20241202       10:52:45
+/INPUT,'__DATA','mac','C:\repos\apdl-development-lecture\models\m0\',, 0
+FINISH  
+! /EXIT,ALL 

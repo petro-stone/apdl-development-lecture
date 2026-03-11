@@ -1,0 +1,10 @@
+! _SOLU
+
+
+/solu
+
+allsel
+antype,0
+solve
+
+finish

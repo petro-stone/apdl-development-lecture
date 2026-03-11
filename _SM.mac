@@ -1,0 +1,22 @@
+! _SM
+
+
+/prep7
+
+! Bottom flange
+*if,shape,eq,'I',then
+  blc4 , 0 , 0 , L , bf/2
+  blc4 , 0 , 0 , L , -bf/2
+*endif
+
+! Top flange
+wpoffs,,,d
+blc4 , 0 , 0 , L , bf/2
+blc4 , 0 , 0 , L , -bf/2
+wpoffs,,,-d
+
+! Web
+wprota,,90
+blc4,0,0,L,d
+
+nummrg,kp

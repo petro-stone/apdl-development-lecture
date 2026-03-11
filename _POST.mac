@@ -1,0 +1,11 @@
+! _POST
+
+
+/post1
+
+set,last
+/vup,1,z
+/view,1,1,1,1
+/auto,1
+/eshape,1
+plnsol,s,eqv

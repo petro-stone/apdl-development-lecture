@@ -1,0 +1,15 @@
+! _FEM
+
+
+/prep7
+
+asel,s,loc,z,0
+asel,a,loc,z,d
+aatt,1,,1,,SEC_flange
+aesize,all,FEM_esize
+amesh,all
+
+asel,inve
+aatt,1,,1,,SEC_web
+aesize,all,FEM_esize
+amesh,all

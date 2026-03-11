@@ -1,0 +1,14 @@
+! _MAIN
+
+
+/prep7
+_ATTR
+_SM
+_FEM
+
+/solu
+_BC
+_SOLU
+
+/post1
+_POST

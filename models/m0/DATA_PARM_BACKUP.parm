@@ -1,0 +1,28 @@
+/NOPR
+*SET,BF      , 0.350000000000000    
+*SET,D       , 0.500000000000000    
+*SET,FEM_ESIZE, 0.500000000000000E-01
+*SET,L       ,  6.00000000000000    
+*SET,NC      ,  121.000000000000    
+*SET,NF      ,  461.157024793388    
+*SET,Q       ,  9300.00000000000    
+*SET,SEC_FLANGE,  1.00000000000000    
+*SET,SEC_WEB ,  2.00000000000000    
+*SET,TF      , 0.125000000000000E-01
+*SET,TW      , 0.800000000000000E-02
+*SET,_BUTTON ,  1.00000000000000    
+*SET,_GUI_CLR_BG,' systemButtonFace                                                                                                                                                                                                                               '
+*SET,_GUI_CLR_FG,' systemButtonText                                                                                                                                                                                                                               '
+*SET,_GUI_CLR_INFOBG,' systemInfoBackground                                                                                                                                                                                                                           '
+*SET,_GUI_CLR_SEL,' systemHighlight                                                                                                                                                                                                                                '
+*SET,_GUI_CLR_SELBG,' systemHighlight                                                                                                                                                                                                                                '
+*SET,_GUI_CLR_SELFG,' systemHighlightText                                                                                                                                                                                                                            '
+*SET,_GUI_CLR_WIN,' systemWindow                                                                                                                                                                                                                                   '
+*SET,_GUI_FNT_FMLY,'Arial                                                                                                                                                                                                                                           '
+*SET,_GUI_FNT_PXLS,  16.0000000000000    
+*SET,_GUI_FNT_SLNT,'r                                                                                                                                                                                                                                               '
+*SET,_GUI_FNT_WEGT,'medium                                                                                                                                                                                                                                          '
+*SET,_RETURN ,  0.00000000000000    
+*SET,_STATUS ,  1.00000000000000    
+*SET,_UIQR   ,  1.00000000000000    
+/GO  

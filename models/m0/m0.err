@@ -1,0 +1,33 @@
+/COM,ANSYS RELEASE 2025 R1           BUILD 25.1      UP20241202       10:42:30
+
+ *** WARNING ***                         CP =       2.156   TIME= 10:43:19
+ ET is not a recognized BEGIN command, abbreviation, or macro.  This     
+ command will be ignored.                                                
+
+ *** WARNING ***                         CP =       2.203   TIME= 10:43:19
+ MP is not a recognized BEGIN command, abbreviation, or macro.  This     
+ command will be ignored.                                                
+
+ *** WARNING ***                         CP =       2.219   TIME= 10:43:19
+ MP is not a recognized BEGIN command, abbreviation, or macro.  This     
+ command will be ignored.                                                
+
+ *** WARNING ***                         CP =       2.250   TIME= 10:43:19
+ SECTYPE is not a recognized BEGIN command, abbreviation, or macro.      
+ This command will be ignored.                                           
+
+ *** WARNING ***                         CP =       2.250   TIME= 10:43:19
+ SECDATA is not a recognized BEGIN command, abbreviation, or macro.      
+ This command will be ignored.                                           
+
+ *** WARNING ***                         CP =      26.516   TIME= 10:44:04
+ Meshing of area 1 aborted by user                                       
+  (Logfile for this session requires correction).                        
+
+ *** ERROR ***                           CP =      38.469   TIME= 10:44:16
+ An unexpected error ( SIG$BREAK ) has occurred...  MAPDL internal data  
+ has been corrupted.  MAPDL is unable to recover and will terminate.     
+ Previously saved files are unaffected.  Please send the data leading    
+ to this operation to your technical support provider, as this will      
+ allow ANSYS, Inc to improve the program.                                
+/COM,ANSYS RELEASE 2025 R1           BUILD 25.1      UP20241202       10:44:33
